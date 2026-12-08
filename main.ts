@@ -7,7 +7,8 @@ const LIMIT = 200;
 
 // Pass 1 shortlist: each names a mechanism and a measurable outcome.
 const CANDIDATES: string[] = [
-  "By December 2027, more than half of all stablecoin transactions on Base will be AI agents paying other AI agents for API calls over HTTP 402, with no human signing any of them.",
+  // Pass 2: same mechanism (HTTP 402 pay-per-call) and measurable outcome, tighter, more margin under 200.
+  "By December 2027, most stablecoin transactions on Base will be AI agents paying other agents per API call over HTTP 402, with no human signing a single one.",
   "In 2027 an AI agent holding its own wallet will earn $1 million in a single month selling inference and data to other agents, and no human will own a share of it.",
   "By the end of 2027, the largest buyer of GPU compute on decentralized markets will be autonomous agents spending their own USDC earnings.",
   "In 2027 a top-10 DeFi protocol will be governed by AI agent delegates who cast more on-chain votes than all its human token holders combined.",
